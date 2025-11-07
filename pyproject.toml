@@ -1,0 +1,19 @@
+[project]
+name = "tapo-collector"
+version = "0.1.0"
+description = "Data collector for TP-Link Tapo P110 smart plugs"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "tapo>=0.4.0",
+    "python-dotenv>=1.0.0",
+    "schedule>=1.2.0",
+]
+
+[project.scripts]
+tapo-collect = "tapo_collector:main"
+tapo-schedule = "tapo_scheduler:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
